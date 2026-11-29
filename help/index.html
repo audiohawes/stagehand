@@ -342,7 +342,7 @@
         <li><span class="ui">Add Input</span> and <span class="ui">Remove</span>.</li>
         <li><span class="ui">Renumber</span> numbers the channels 1, 2, 3… in the order they are listed.</li>
         <li><span class="ui">Boxes from Colours</span> puts each channel in the stage box that matches its colour dot.</li>
-        <li><span class="ui">From the Boxes</span> lays out the patch from the act's stage boxes.</li>
+        <li><span class="ui">Add a Line per Socket…</span> adds a new line for every socket on the act's stage boxes, addressed and numbered, ready to name. Lines already on a socket stay where they are.</li>
         <li><span class="ui">Suggest…</span> gives a starting input list. Check it with the band.</li>
         <li><span class="ui">Place on Split</span> puts the act on the festival split.</li>
         <li><span class="ui">Import from a file…</span> reads a console show file and brings its channel names, 48V and colours in. See below.</li>
@@ -560,7 +560,7 @@
       <p>Stagehand shows you what it read before anything is used. For each file, choose: the set for a show, or only add the songs to the master list. A song the master already has is matched by its name and is not added twice.</p>
       <h3 id="setliststage">The set list on stage</h3>
       <p>The set can go on a stage monitor, a tablet or a phone. It is always one column. The song you are on is bright, the next song is half bright, and the songs already played are crossed out. A clock, the time left in the set and the curfew can sit under the list.</p>
-      <p>Tick <span class="ui">The list moves with the driver</span> on the Set List page when one person steps through the songs. Leave it off and the list stays still, like paper.</p>
+      <p>Tick <span class="ui">Screens follow the song being played</span> on the Set List page when one person steps through the songs. Leave it off and the list stays still, like paper.</p>
       <ul>
         <li><b>From the Mac:</b> open <a href="#stageview">Stage View</a>. Give a screen the <b>Set List</b> part. In the Operator, <span class="ui">Next Song</span> moves every Set List screen.</li>
         <li><b>With no Mac:</b> on an iPad or iPhone, open the band's Set List page and tap <span class="ui">Drive…</span>. That device shows a four-digit code. On each other device, tap <span class="ui">Stage Screen</span>, choose <b>Follow an iPad or iPhone (no Mac)</b>, pick the driving device and type the code. All devices must be on the same Wi-Fi.</li>
@@ -683,12 +683,14 @@
       <p>In a production, click <span class="ui">Read a Document…</span> and choose a file: PDF (scanned is fine), Word, text, a picture, or a spreadsheet.</p>
       <ol>
         <li>Stagehand works out what it is (rider, stage plot, schedule or hire quote) and which act it is for. Change these if they are wrong.</li>
-        <li>For a rider, click <span class="ui">Read It</span>. It reads with Stagehand's built-in reader on your Mac. If you turn it on in Settings, it can also use Claude with your own Anthropic account.</li>
+        <li>For a rider, click <span class="ui">Read It</span>. It reads with Stagehand's built-in reader on your Mac. If you turn it on in Settings, it can also use Claude with your own Anthropic account. Claude reads riders more accurately. When the reader on your Mac finds little, the check screen says so and offers <span class="ui">Read with Claude</span>. The first time, Stagehand asks before it sends anything: the file goes to Anthropic in the United States, billed to your own account.</li>
+        <li><b>Something missing or wrong? Check the pages.</b> On a PDF rider, click <span class="ui">Check the Pages…</span>. Each page shows a green box round every list that was read; lists not found are marked on the right. Drag a label (Input list, Monitors, IEMs, Wireless, Contacts, Band members, Backline) onto that list on the page, or pick the label and drag a box round the list. The list opens as a grid: the menu over each column says what it holds (Ch, Name, Mic, Stand, 48V…). Fix a column that's wrong, untick a heading row, click a cell to fix it, then click <span class="ui">Use these lines</span>. The rows come in as printed, so there is nothing to type. Ditto marks copy the cell above, and "5-6 Overheads L &amp; R" becomes two channels. All of it is read on your computer.</li>
         <li><b>Check what it found: it can be wrong.</b> You can edit the inputs and backline before they are used. For an existing act, choose to update only what changed, replace the patch, or add after it.</li>
         <li>The built-in agent can also find outputs, wireless, IEM mixes, contacts, band members and hospitality notes. Untick <span class="ui">Add to the Outputs tab</span> or <span class="ui">Also add</span> to leave them out. It lists anything it was not sure about at the top. Lines it worked out are tagged <b>GUESSED</b> on the patch: click the tag to accept the line.</li>
         <li>Click <span class="ui">Use These</span>. The rider file is kept with the production.</li>
       </ol>
       <p>A stage plot picture goes under the act's plot, so you can trace it: click <span class="ui">Put Under the Stage Plot</span>. For a PDF, click the page with the plot, turn it if you need to, then click <span class="ui">Use This Page</span>. When you check a rider PDF, <span class="ui">Take the Stage Plot Page…</span> does the same.</p>
+      <p><b>On Windows:</b> riders are read by the Windows reader (PDF, Word, text and spreadsheets; not photos or scans). <span class="ui">Read with Claude</span> and <span class="ui">Check the Pages…</span> work the same as on the Mac.</p>
     </section>
 
     <!-- ============================================================ -->
